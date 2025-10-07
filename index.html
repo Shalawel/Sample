@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deepak Rajak - Generalist UX & UI Designer</title>
+    <meta name="description" content="Deepak Rajak - Creative Generalist UX & UI Designer with 9+ years of experience in digital products, brand campaigns, and motion design.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loader">
+            <div class="loader-circle"></div>
+            <p>Loading Portfolio...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text" onclick="showPage('home')">Deepak Rajak</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link" onclick="showPage('home')">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" onclick="scrollToSection('about')">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" onclick="scrollToSection('software')">Software</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" onclick="scrollToSection('work-areas')">Work Areas</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" onclick="scrollToSection('blog')">Blog</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link" onclick="scrollToSection('contact')">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb Navigation -->
+    <div id="breadcrumb" class="breadcrumb" style="display: none;">
+        <div class="container">
+            <nav class="breadcrumb-nav">
+                <a href="#" onclick="showPage('home')" class="breadcrumb-link">Home</a>
+                <span class="breadcrumb-separator">></span>
+                <span id="breadcrumb-current">Work Areas</span>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Main Portfolio Page -->
+    <div id="main-portfolio" class="page-content active">
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-name">
+                            <span class="typing-text">Deepak Rajak</span>
+                        </h1>
+                        <h2 class="hero-title">Generalist UX & UI Designer</h2>
+                        <p class="hero-description">
+                            Creative designer with 9+ years across digital products, brand campaigns, and motion design. 
+                            Skilled in user research, wireframing, usability testing, and responsive design.
+                        </p>
+                        <div class="hero-buttons">
+                            <button class="btn btn--primary hero-btn" onclick="scrollToSection('work-areas')">View Portfolio</button>
+                            <button class="btn btn--outline hero-btn" onclick="scrollToSection('contact')">Contact Me</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-bg-animation"></div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Me</h2>
+                    <p class="section-subtitle">Passionate about creating meaningful digital experiences</p>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="about-summary">
+                            Creative Generalist UX & UI Designer with 9+ years across digital products, brand campaigns, 
+                            and motion/video design. Skilled in user research, wireframing, usability testing, responsive design, 
+                            and design systems, while also excelling in branding, campaign design, and motion graphics.
+                        </p>
+                        <div class="education">
+                            <h3>Education</h3>
+                            <div class="education-item">
+                                <h4>B.Des – Fashion & Apparel (Leather Design)</h4>
+                                <p>NIFT Kolkata • 2010-2014</p>
+                                <p>Learned design fundamentals, material exploration, product development, and prototyping.</p>
+                            </div>
+                        </div>
+                        <div class="strengths">
+                            <h3>Professional Strengths</h3>
+                            <div class="strengths-list">
+                                <span class="strength-tag">User Research</span>
+                                <span class="strength-tag">Visual Communication</span>
+                                <span class="strength-tag">Design Thinking</span>
+                                <span class="strength-tag">Storytelling</span>
+                                <span class="strength-tag">Collaboration</span>
+                                <span class="strength-tag">Stakeholder Management</span>
+                                <span class="strength-tag">Time Management</span>
+                                <span class="strength-tag">Adaptability</span>
+                                <span class="strength-tag">Trend Forecasting</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="skills-grid">
+                        <h3>Core Competencies</h3>
+                        <div class="skills-list">
+                            <span class="skill-tag">Generalist UX Design</span>
+                            <span class="skill-tag">User Research</span>
+                            <span class="skill-tag">Usability Testing</span>
+                            <span class="skill-tag">Information Architecture</span>
+                            <span class="skill-tag">Wireframing & Prototyping</span>
+                            <span class="skill-tag">Responsive Design</span>
+                            <span class="skill-tag">Design Systems</span>
+                            <span class="skill-tag">Interaction Design</span>
+                            <span class="skill-tag">A/B Testing</span>
+                            <span class="skill-tag">Visual Storytelling</span>
+                            <span class="skill-tag">Branding & Identity</span>
+                            <span class="skill-tag">Typography</span>
+                            <span class="skill-tag">Motion Graphics</span>
+                            <span class="skill-tag">Video Editing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Software Section -->
+        <section id="software" class="software">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Software & Tools</h2>
+                    <p class="section-subtitle">Technologies I work with daily</p>
+                </div>
+                <div class="software-categories">
+                    <!-- Design Tools -->
+                    <div class="software-category">
+                        <h3 class="category-title">Design Tools</h3>
+                        <div class="tools-grid">
+                            <div class="tool-card" data-tool="Figma">
+                                <div class="tool-icon">🎨</div>
+                                <h4>Figma</h4>
+                            </div>
+                            <div class="tool-card" data-tool="Adobe XD">
+                                <div class="tool-icon">✨</div>
+                                <h4>Adobe XD</h4>
+                            </div>
+                            <div class="tool-card" data-tool="Photoshop">
+                                <div class="tool-icon">🖼️</div>
+                                <h4>Photoshop</h4>
+                            </div>
+                            <div class="tool-card" data-tool="Illustrator">
+                                <div class="tool-icon">🎭</div>
+                                <h4>Illustrator</h4>
+                            </div>
+                            <div class="tool-card" data-tool="InDesign">
+                                <div class="tool-icon">📄</div>
+                                <h4>InDesign</h4>
+                            </div>
+                            <div class="tool-card" data-tool="After Effects">
+                                <div class="tool-icon">🎬</div>
+                                <h4>After Effects</h4>
+                            </div>
+                            <div class="tool-card" data-tool="Premiere Pro">
+                                <div class="tool-icon">📹</div>
+                                <h4>Premiere Pro</h4>
+                            </div>
+                            <div class="tool-card" data-tool="CorelDRAW">
+                                <div class="tool-icon">🌟</div>
+                                <h4>CorelDRAW</h4>
+                            </div>
+                            <div class="tool-card" data-tool="Canva">
+                                <div class="tool-icon">🎯</div>
+                                <h4>Canva</h4>
+                            </div>
+                            <div class="tool-card" data-tool="Blender">
+                                <div class="tool-icon">🔮</div>
+                                <h4>Blender</h4>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI Tools -->
+                    <div class="software-category">
+                        <h3 class="category-title">AI Tools</h3>
+                        <div class="tools-grid">
+                            <div class="tool-card" data-tool="Adobe Firefly">
+                                <div class="tool-icon">🔥</div>
+                                <h4>Adobe Firefly</h4>
+                            </div>
+                            <div class="tool-card" data-tool="MidJourney">
+                                <div class="tool-icon">🚀</div>
+                                <h4>MidJourney</h4>
+                            </div>
+                            <div class="tool-card" data-tool="ChatGPT">
+                                <div class="tool-icon">🤖</div>
+                                <h4>ChatGPT</h4>
+                            </div>
+                            <div class="tool-card" data-tool="Google Gemini">
+                                <div class="tool-icon">💎</div>
+                                <h4>Google Gemini</h4>
+                            </div>
+                            <div class="tool-card" data-tool="Runway Gen-3">
+                                <div class="tool-icon">🎪</div>
+                                <h4>Runway Gen-3</h4>
+                            </div>
+                            <div class="tool-card" data-tool="Stable Diffusion">
+                                <div class="tool-icon">🌀</div>
+                                <h4>Stable Diffusion</h4>
+                            </div>
+                            <div class="tool-card" data-tool="Leonardo AI">
+                                <div class="tool-icon">🎨</div>
+                                <h4>Leonardo AI</h4>
+                            </div>
+                            <div class="tool-card" data-tool="ElevenLabs">
+                                <div class="tool-icon">🔊</div>
+                                <h4>ElevenLabs</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Areas Section -->
+        <section id="work-areas" class="work-areas">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Work Areas</h2>
+                    <p class="section-subtitle">Specialized expertise across multiple domains</p>
+                </div>
+                <div class="work-areas-grid">
+                    <div class="work-area-card" onclick="showGallery('ux-design')">
+                        <div class="work-area-icon">🎨</div>
+                        <h3>UX Design</h3>
+                        <p>User research, wireframing, prototyping, usability testing</p>
+                        <div class="work-area-stats">
+                            <span class="stat">5 projects</span>
+                        </div>
+                        <div class="view-projects-btn">View Projects →</div>
+                    </div>
+                    <div class="work-area-card" onclick="showGallery('graphic-design')">
+                        <div class="work-area-icon">🖼️</div>
+                        <h3>Graphic Design</h3>
+                        <p>Brand campaigns, marketing collaterals, print design</p>
+                        <div class="work-area-stats">
+                            <span class="stat">5 projects</span>
+                        </div>
+                        <div class="view-projects-btn">View Projects →</div>
+                    </div>
+                    <div class="work-area-card" onclick="showGallery('motion-graphics')">
+                        <div class="work-area-icon">🎬</div>
+                        <h3>Motion Graphics</h3>
+                        <p>Video editing, animations, interactive content</p>
+                        <div class="work-area-stats">
+                            <span class="stat">5 projects</span>
+                        </div>
+                        <div class="view-projects-btn">View Projects →</div>
+                    </div>
+                    <div class="work-area-card" onclick="showGallery('design-systems')">
+                        <div class="work-area-icon">⚙️</div>
+                        <h3>Design Systems</h3>
+                        <p>Scalable design frameworks, component libraries</p>
+                        <div class="work-area-stats">
+                            <span class="stat">5 projects</span>
+                        </div>
+                        <div class="view-projects-btn">View Projects →</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="blog">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Blog</h2>
+                    <p class="section-subtitle">Insights, trends, and thoughts on design and technology</p>
+                </div>
+                <div id="latest-blog-posts" class="blog-grid">
+                    <!-- Blog posts will be populated here -->
+                </div>
+                <div class="blog-actions">
+                    <a href="blog.html" class="btn btn--primary blog-view-all">View All Posts</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Let's Work Together</h2>
+                    <p class="section-subtitle">Ready to bring your ideas to life?</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <a href="mailto:deepakrajak.info@gmail.com">deepakrajak.info@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div class="contact-details">
+                                <h4>Phone</h4>
+                                <a href="tel:+917980213310">+91 7980213310</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h4>Location</h4>
+                                <p>Kolkata, India</p>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="https://linkedin.com/in/deepak-rajak-18483627" target="_blank" class="social-link">
+                                <span class="social-icon">💼</span>
+                                LinkedIn
+                            </a>
+                            <a href="https://behance.net/DeepakRajak" target="_blank" class="social-link">
+                                <span class="social-icon">🎨</span>
+                                Behance
+                            </a>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Name</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" class="form-label">Subject</label>
+                            <input type="text" id="subject" name="subject" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-content">
+                    <p>&copy; 2024 Deepak Rajak. All rights reserved.</p>
+                    <p>Crafted with passion for great design</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Gallery Page -->
+    <div id="gallery-page" class="page-content">
+        <section class="gallery-section">
+            <div class="container">
+                <div class="gallery-header">
+                    <div class="gallery-title-container">
+                        <button class="back-btn" onclick="showPage('home')">← Back to Portfolio</button>
+                        <h1 id="gallery-title" class="gallery-title">UX Design Projects</h1>
+                        <p id="gallery-subtitle" class="gallery-subtitle">User research, wireframing, prototyping, usability testing</p>
+                    </div>
+                </div>
+                <div id="projects-grid" class="projects-grid">
+                    <!-- Projects will be dynamically populated -->
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Blog Page -->
+    <div id="blog-page" class="page-content">
+        <section class="blog-page-section">
+            <div class="container">
+                <div class="blog-page-header">
+                    <button class="back-btn" onclick="showPage('home')">← Back to Home</button>
+                    <h1 class="page-title">All Blog Posts</h1>
+                    <p class="page-subtitle">Insights, trends, and thoughts on design and technology</p>
+                </div>
+                
+                <div class="blog-filters">
+                    <div class="search-container">
+                        <input type="text" id="blog-search" class="form-control" placeholder="Search blog posts...">
+                    </div>
+                    <div class="filter-buttons">
+                        <button class="filter-btn active" data-category="all">All</button>
+                        <button class="filter-btn" data-category="UX Design">UX Design</button>
+                        <button class="filter-btn" data-category="Graphic Design">Graphic Design</button>
+                        <button class="filter-btn" data-category="Motion Graphics">Motion Graphics</button>
+                        <button class="filter-btn" data-category="Design Systems">Design Systems</button>
+                    </div>
+                </div>
+                
+                <div id="all-blog-posts" class="blog-posts-grid">
+                    <!-- All blog posts will be populated here -->
+                </div>
+                
+                <div class="pagination">
+                    <button id="load-more-btn" class="btn btn--outline">Load More Posts</button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Blog Detail Page -->
+    <div id="blog-detail-page" class="page-content">
+        <section class="blog-detail-section">
+            <div class="container">
+                <div class="blog-detail-header">
+                    <button class="back-btn" onclick="showPage('blog')">← Back to Blog</button>
+                </div>
+                
+                <article class="blog-article">
+                    <div class="blog-article-header">
+                        <div id="blog-cover-image" class="blog-cover-image">
+                            <!-- Cover image will be displayed here -->
+                        </div>
+                        <div class="blog-article-meta">
+                            <span id="blog-category" class="blog-category-badge">Category</span>
+                            <time id="blog-date" class="blog-date">Date</time>
+                        </div>
+                        <h1 id="blog-title" class="blog-article-title">Blog Post Title</h1>
+                        <div class="blog-author-info">
+                            <span class="blog-author">By Deepak Rajak</span>
+                        </div>
+                    </div>
+                    
+                    <div class="blog-article-content">
+                        <div id="blog-content" class="blog-content">
+                            <!-- Blog content will be populated here -->
+                        </div>
+                        
+                        <div class="blog-tags">
+                            <h4>Tags</h4>
+                            <div id="blog-tags-list" class="tags-list">
+                                <!-- Tags will be populated here -->
+                            </div>
+                        </div>
+                        
+                        <div class="blog-actions">
+                            <button id="blog-like-btn" class="blog-like-btn">
+                                <span class="heart">♡</span>
+                                <span id="blog-like-count">0</span>
+                            </button>
+                            <button id="blog-share-btn" class="share-btn">Share Post</button>
+                        </div>
+                    </div>
+                </article>
+                
+                <div class="blog-comments-section">
+                    <h3>Comments</h3>
+                    <form id="blog-comment-form" class="blog-comment-form">
+                        <div class="form-group">
+                            <input type="text" id="blog-comment-name" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="blog-comment-email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="blog-comment-text" class="form-control" rows="4" placeholder="Leave a comment..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn--primary">Post Comment</button>
+                    </form>
+                    <div id="blog-comments-list" class="blog-comments-list">
+                        <!-- Comments will be populated here -->
+                    </div>
+                </div>
+                
+                <div class="related-posts">
+                    <h3>Related Posts</h3>
+                    <div id="related-posts-list" class="related-posts-grid">
+                        <!-- Related posts will be populated here -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Project Detail Page -->
+    <div id="project-detail-page" class="page-content">
+        <section class="project-detail-section">
+            <div class="container">
+                <div class="project-detail-header">
+                    <button class="back-btn" id="back-to-gallery">← Back to Gallery</button>
+                    <div class="project-navigation">
+                        <button id="prev-project" class="nav-project-btn">← Previous</button>
+                        <button id="next-project" class="nav-project-btn">Next →</button>
+                    </div>
+                </div>
+                
+                <div class="project-detail-content">
+                    <div class="project-hero">
+                        <div id="project-image-gallery" class="project-image-gallery">
+                            <!-- Project images will be populated here -->
+                        </div>
+                    </div>
+                    
+                    <div class="project-info">
+                        <div class="project-main-info">
+                            <h1 id="project-title" class="project-title">Project Title</h1>
+                            <div class="project-meta">
+                                <span id="project-category" class="project-category">Category</span>
+                                <div class="project-actions">
+                                    <button id="like-btn" class="like-btn">
+                                        <span class="heart">♡</span>
+                                        <span id="like-count">0</span>
+                                    </button>
+                                    <button id="share-btn" class="share-btn">Share</button>
+                                </div>
+                            </div>
+                            <p id="project-description" class="project-description">Project description will be here...</p>
+                        </div>
+                        
+                        <div class="project-details-grid">
+                            <div class="project-detail-card">
+                                <h3>Project Details</h3>
+                                <div class="detail-item">
+                                    <strong>Client:</strong>
+                                    <span id="project-client">Client Name</span>
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Duration:</strong>
+                                    <span id="project-duration">Duration</span>
+                                </div>
+                                <div class="detail-item">
+                                    <strong>Role:</strong>
+                                    <span id="project-role">Role</span>
+                                </div>
+                            </div>
+                            
+                            <div class="project-detail-card">
+                                <h3>Tools & Technologies</h3>
+                                <div id="project-tools" class="tools-list">
+                                    <!-- Tools will be populated here -->
+                                </div>
+                            </div>
+                            
+                            <div class="project-detail-card">
+                                <h3>Challenge</h3>
+                                <p id="project-challenge">Challenge description...</p>
+                            </div>
+                            
+                            <div class="project-detail-card">
+                                <h3>Solution</h3>
+                                <p id="project-solution">Solution description...</p>
+                            </div>
+                            
+                            <div class="project-detail-card">
+                                <h3>Results</h3>
+                                <p id="project-results">Results description...</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Comments Section -->
+                        <div class="comments-section">
+                            <h3>Feedback & Comments</h3>
+                            <form id="comment-form" class="comment-form">
+                                <div class="form-group">
+                                    <input type="text" id="comment-name" class="form-control" placeholder="Your Name" required>
+                                </div>
+                                <div class="form-group">
+                                    <textarea id="comment-text" class="form-control" rows="3" placeholder="Leave your feedback..." required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn--primary">Post Comment</button>
+                            </form>
+                            <div id="comments-list" class="comments-list">
+                                <!-- Comments will be populated here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Image Lightbox Modal -->
+    <div id="image-lightbox" class="modal hidden">
+        <div class="modal-overlay" onclick="closeLightbox()"></div>
+        <div class="lightbox-content">
+            <button class="lightbox-close" onclick="closeLightbox()">×</button>
+            <img id="lightbox-image" src="" alt="Project Image">
+            <div class="lightbox-nav">
+                <button id="lightbox-prev" class="lightbox-nav-btn">‹</button>
+                <button id="lightbox-next" class="lightbox-nav-btn">›</button>
+            </div>
+            <div id="lightbox-caption" class="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <!-- Share Modal -->
+    <div id="share-modal" class="modal hidden">
+        <div class="modal-overlay" onclick="closeShareModal()"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Share Project</h3>
+                <button class="modal-close" onclick="closeShareModal()">×</button>
+            </div>
+            <div class="modal-body">
+                <div class="share-options">
+                    <button class="share-option" onclick="shareOn('linkedin')">
+                        <span class="share-icon">💼</span>
+                        LinkedIn
+                    </button>
+                    <button class="share-option" onclick="shareOn('twitter')">
+                        <span class="share-icon">🐦</span>
+                        Twitter
+                    </button>
+                    <button class="share-option" onclick="shareOn('facebook')">
+                        <span class="share-icon">📘</span>
+                        Facebook
+                    </button>
+                    <button class="share-option" onclick="copyProjectLink()">
+                        <span class="share-icon">🔗</span>
+                        Copy Link
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
